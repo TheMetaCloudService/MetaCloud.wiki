@@ -1,4 +1,1 @@
-Requirements
-***
-Requirements2
-***
+[Requirements](https://github.com/TheMetaCloudService/MetaCloud/wiki/Setup/#Requirements)
