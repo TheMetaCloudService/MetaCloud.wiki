@@ -2,6 +2,8 @@
 The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).
 
 These can be made for any type of services - from BungeeCord to vanilla servers. It can handle multiple domains.
+# Hub
+The Hub module allows playern to connect to an lobby service by using `/hub`
 
 # SyncProxy
 The SyncProxy module manages the Motd, and the tab list header and footer.
