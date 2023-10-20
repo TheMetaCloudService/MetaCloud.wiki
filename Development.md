@@ -48,13 +48,14 @@
 
 # CloudAPI Example
 
+## Cloudplayer
 **How to get a CloudPlayer**
 ```bash
 CloudPlayer cloudPlayer = CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME");
 ```
 
 
-## service
+## Cloudservice
 **How to get a CloudService**
 ```bash
 CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
