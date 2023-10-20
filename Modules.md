@@ -1,3 +1,11 @@
+# Notify
+The Notify module shows player if an service starts, stopps end more
+
+## Permissions
+```bash
+metacloud.notify
+```
+
 # CloudFlare
 The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).
 
