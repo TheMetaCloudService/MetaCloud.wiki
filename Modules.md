@@ -1,4 +1,12 @@
+# CloudFlare
+## Information 
+The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).
+These can be made for any type of services - from BungeeCord to vanilla servers. It can handle multiple domains.
+
 # SyncProxy
+## Information
+The SyncProxy module manages the Motd, and the tab list header and footer.
+
 ## Placeholders
 **For the MOTD**
 ```bash
@@ -32,88 +40,6 @@
 %proxy_id% -> Displays the ID of the proxy
 %service_id% -> Shows the ID of the service
 ```
-***
-## configuration
-```bash
-{
-  "configuration": [
-    {
-      "targetGroup": "Bungee",
-      "motdEnabled": true,
-      "tabEnabled": true,
-      "maintenancen": [
-        {
-          "protocol": "§8▷ §c§lMaintenance",
-          "firstline": "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future §8• §f§l1.16-1.20.✘",
-          "secondline": "§8➥ ✎ §7We are in §f§lMAINTENANCE §8| §8◣ §b§l%proxy_name% §8◥",
-          "playerinfos": [
-            "",
-            "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future",
-            "",
-            "  Our Discord §8▷ §b4kKEcaP9WC",
-            "  Developed by §8▷ §b§lRauchigesEtwas",
-            ""
-          ]
-        },
-        {
-          "protocol": "§8▷ §c§lMaintenance",
-          "firstline": "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future §8• §f§l1.16-1.20.✘",
-          "secondline": "§8➥ ✂ §7Download this §fCloudsystem §7on §b§lSPIGOT§3§lMC",
-          "playerinfos": [
-            "",
-            "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future",
-            "",
-            "  Our Discord §8▷ §b4kKEcaP9WC",
-            "  Developed by §8▷ §b§lRauchigesEtwas",
-            ""
-          ]
-        }
-      ],
-      "defaults": [
-        {
-          "protocol": "§8▷ §b§l%online_players%§8/§b§l%max_players%",
-          "firstline": "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future §8• §f§l1.16-1.20.✘",
-          "secondline": "§8➥ ✂ §7Download this §fCloudsystem §7on §b§lSPIGOT§3§lMC",
-          "playerinfos": [
-            "",
-            "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future",
-            "",
-            "  Our Discord §8▷ §b§l4kKEcaP9WC",
-            "  Developed by §8▷ §b§lRauchigesEtwas",
-            ""
-          ]
-        },
-        {
-          "protocol": "§8▷ §b§l%online_players%§8/§b§l%max_players%",
-          "firstline": "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future §8• §f§l1.16-1.20.✘",
-          "secondline": "§8➥ ✎ §7The network now §f§lONLINE §8| §8◣ §b§l%proxy_name% §8◥",
-          "playerinfos": [
-            "",
-            "§8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Futuree",
-            "",
-            "  Our Discord §8▷ §b§l4kKEcaP9WC",
-            "  Developed by §8▷ §b§lRauchigesEtwas",
-            ""
-          ]
-        }
-      ],
-      "tablist": [
-        {
-          "header": "\n      §8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future §8• §b§l%online_players% §7/ §3§l%max_players% §8◄      \n   §8► §7Your current server §8▷ §b§l%service_name% §8◄   \n",
-          "footer": "\n        §8► §7Discord §8▷ §b§ldiscord.gg/§3§l4kKEcaP9WC §8◄       \n§8► §7Developer §8▷ §b§lReauchiges§3§lEtwas §8◄\n"
-        },
-        {
-          "header": "\n      §8► §b§lMeta§3§lCloud §8▷ §7Ready §ffor §7Future §8• §b§l%online_players% §7/ §3§l%max_players% §8◄      \n   §8► §7Your current proxy §8▷ §b§l%proxy_name% §8◄   \n",
-          "footer": "\n        §8► §7Discord §8▷ §b§ldiscord.gg/§3§l4kKEcaP9WC §8◄       \n§8► §7Website §8▷ §b§lmetacloud§3§lservice.eu §8◄\n"
-        }
-      ]
-    }
-  ]
-}
-```
-
-
-
 
 
 # Permission
