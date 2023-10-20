@@ -1,6 +1,6 @@
 # SyncProxy
 ## Placeholders
-For the MOTD
+**For the MOTD**
 ```bash
 %proxy_name% -> Displays the name of the proxy service (e.g., Proxy#1)
 %proxy_node% - >Shows the node where the proxy is running
@@ -11,7 +11,7 @@ For the MOTD
 %max_players% -> Displays the maximum number of players who can log in
 ```
 ***
-For the Tablist
+**For the Tablist**
 ```bash
 %service_name% -> Displays the service name (e.g., MyService)
 %time% -> Shows the current time or a timestamp
@@ -33,7 +33,7 @@ For the Tablist
 %service_id% -> Shows the ID of the service
 ```
 ***
-How looks the config?
+**How looks the config?**
 ```bash
 {
   "configuration": [
@@ -109,5 +109,44 @@ How looks the config?
       ]
     }
   ]
+}
+```
+
+## Permission
+**How looks the config?**
+```bash
+{
+  "groups": [
+    {
+      "group": "admin",
+      "isDefault": false,
+      "tagPower": 0,
+      "prefix": "§cAdmin §8| §7",
+      "suffix": "",
+      "permissions": [
+        {
+          "permission": "*",
+          "able": true,
+          "time": "LIFETIME"
+        }
+      ],
+      "included": [
+        {
+          "group": "member",
+          "time": "LIFETIME"
+        }
+      ]
+    },
+    {
+      "group": "member",
+      "isDefault": true,
+      "tagPower": 99,
+      "prefix": "§eMember §8| §7",
+      "suffix": "",
+      "permissions": [],
+      "included": []
+    }
+  ],
+  "players": []
 }
 ```
