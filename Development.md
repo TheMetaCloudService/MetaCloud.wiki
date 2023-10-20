@@ -60,7 +60,10 @@ CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connect(CloudAPI.ge
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRanked("GROUP");
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRandom("GROUP");
 ```
-
+**Send an message to a cloudplayer**
+```bash
+CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").sendMessage("EXAMPLE");
+```
 
 ## Cloudservice
 **How to get a CloudService**
