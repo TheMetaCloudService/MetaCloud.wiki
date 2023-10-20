@@ -1,1 +1,9 @@
 # Repository
+
+'''
+<repository>
+  <id>metacloudservice-releases</id>
+  <name> ► MetaCloud - Repository</name>
+  <url>https://repo.metacloudservice.eu/releases</url>
+</repository>
+'''
