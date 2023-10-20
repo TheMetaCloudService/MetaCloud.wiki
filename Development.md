@@ -50,12 +50,18 @@ For Maven
 
 **How to get a CloudPlayer**
 ```bash
-        CloudPlayer cloudPlayer = CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME");
+CloudPlayer cloudPlayer = CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME");
 ```
 
 
+## service
 **How to get a CloudService**
 ```bash
-    CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
+CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
 ```
 
+**How to change the Service State**
+```bash
+CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
+cloudService.setState(ServiceState.IN_GAME);
+```
