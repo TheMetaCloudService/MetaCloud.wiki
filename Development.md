@@ -8,6 +8,8 @@ For Maven
 </repository>
 ```
 
+***
+
 For Gradle
 ```bash
 maven {
