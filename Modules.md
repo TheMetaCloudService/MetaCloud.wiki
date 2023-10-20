@@ -45,6 +45,7 @@ The SyncProxy module manages the Motd, and the tab list header and footer.
 The CloudPerms module provides access in Minecraft to the internal Permission Management of Metacloud just like any other permission plugin
 ***
 # Signs
+The sign system has a sorted, animated live-updating sign system
 ## Placeholders
 ```bash
 %service_group_name% -> Displays the name of the service group to which the service belongs.
