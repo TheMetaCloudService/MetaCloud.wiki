@@ -46,7 +46,7 @@
 </dependency>
 ```
 
-# CloudAPI Example
+# CloudAPI
 
 ## Cloudplayer
 **How to get a CloudPlayer**
@@ -89,3 +89,5 @@ CloudAPI.getInstance().getServicePool().getService("SERVICE").shutdown();
 ```bash
 CloudAPI.getInstance().launchService("GROUP", AMOUNT);
 ```
+
+## Events
