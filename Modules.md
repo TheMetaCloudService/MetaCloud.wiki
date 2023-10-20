@@ -1,5 +1,6 @@
 # CloudFlare
-The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).`<br>`
+The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).
+
 These can be made for any type of services - from BungeeCord to vanilla servers. It can handle multiple domains.
 
 # SyncProxy
