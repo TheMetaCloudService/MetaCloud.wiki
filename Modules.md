@@ -42,42 +42,8 @@ The SyncProxy module manages the Motd, and the tab list header and footer.
 
 
 # Permission
-## config
-```bash
-{
-  "groups": [
-    {
-      "group": "admin",
-      "isDefault": false,
-      "tagPower": 0,
-      "prefix": "§cAdmin §8| §7",
-      "suffix": "",
-      "permissions": [
-        {
-          "permission": "*",
-          "able": true,
-          "time": "LIFETIME"
-        }
-      ],
-      "included": [
-        {
-          "group": "member",
-          "time": "LIFETIME"
-        }
-      ]
-    },
-    {
-      "group": "member",
-      "isDefault": true,
-      "tagPower": 99,
-      "prefix": "§eMember §8| §7",
-      "suffix": "",
-      "permissions": [],
-      "included": []
-    }
-  ],
-  "players": []
-}
+The CloudPerms module provides access in Minecraft to the internal Permission Management of Metacloud just like any other permission plugin
+
 ```
 # Signs
 ## Placeholders
