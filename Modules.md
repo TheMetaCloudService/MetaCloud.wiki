@@ -10,7 +10,7 @@ For the MOTD
 %online_players% -> Shows the current number of online players
 %max_players% -> Displays the maximum number of players who can log in
 ```
-
+***
 For the Tablist
 ```bash
 %service_name% -> Displays the service name (e.g., MyService)
@@ -32,6 +32,7 @@ For the Tablist
 %proxy_id% -> Displays the ID of the proxy
 %service_id% -> Shows the ID of the service
 ```
+***
 How looks the config?
 ```bash
 {
