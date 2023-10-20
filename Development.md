@@ -17,7 +17,7 @@
   <version>(VERSION or latest)</version>
 </dependency>
 ```
-
+***
 **This dependency must be taken if you want to develop a module or a plugin**
 ```bash
 <dependency>
@@ -26,7 +26,7 @@
   <version>(VERSION or latest)</version>
 </dependency>
 ```
-
+***
 **This dependency must be taken if you want to develop a plugin and use our permission system**
 ```bash
 <dependency>
@@ -35,8 +35,7 @@
   <version>(VERSION or latest)</version>
 </dependency>
 ```
-
-
+***
 **This dependency must be taken if you want to develop a plugin and use Command system**
 ```bash
 <dependency>
@@ -53,17 +52,19 @@
 ```bash
 CloudPlayer cloudPlayer = CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME");
 ```
-
+***
 **How to change server from cloudplayer**
 ```bash
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connect(CloudAPI.getInstance().getServicePool().getService("SERVICE"));
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRanked("GROUP");
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRandom("GROUP");
 ```
+***
 **Send an message to a cloudplayer**
 ```bash
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").sendMessage("EXAMPLE");
 ```
+***
 **Change the gamemode of an cloudplayer**
 ```bash
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").changeGameMode(GameMode.CREATIVE);
@@ -74,17 +75,17 @@ CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").changeGameMode(Game
 ```bash
 CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
 ```
-
+***
 **How to change the Service State**
 ```bash
 CloudAPI.getInstance().getServicePool().getService("SERVICE").setState(ServiceState.IN_GAME);
 ```
-
+***
 **How to stop a Service**
 ```bash
 CloudAPI.getInstance().getServicePool().getService("SERVICE").shutdown();
 ```
-
+***
 **How to start a Service**
 ```bash
 CloudAPI.getInstance().launchService("GROUP", AMOUNT);
@@ -103,6 +104,7 @@ public class ExampleEventListener implements ICloudListener {
     
 }
 ```
+***
 **Register an Listener**
 ```bash
      CloudAPI.getInstance().getEventDriver().registerListener(new ExampleEventListener());
