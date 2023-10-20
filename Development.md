@@ -46,4 +46,16 @@ For Maven
 </dependency>
 ```
 
-# CloudAPI Example Async & Sync
+# CloudAPI Example
+
+**How to get a CloudPlayer**
+```bash
+        CloudPlayer cloudPlayer = CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME");
+```
+
+
+**How to get a CloudService**
+```bash
+    CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
+```
+
