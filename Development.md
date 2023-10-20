@@ -8,12 +8,40 @@ For Maven
 </repository>
 ```
 
-***
-
-For Gradle
+# Dependencies
+**This dependency must be taken if you want to develop a module**
 ```bash
-maven {
-    name = "metacloudserviceReleases"
-    url = uri("https://repo.metacloudservice.eu/releases")
-}
+<dependency>
+  <groupId>eu.metacloudservice</groupId>
+  <artifactId>metacloud-driver</artifactId>
+  <version>(VERSION or latest)</version>
+</dependency>
+```
+
+**This dependency must be taken if you want to develop a module or a plugin**
+```bash
+<dependency>
+  <groupId>eu.metacloudservice</groupId>
+  <artifactId>metacloud-api</artifactId>
+  <version>(VERSION or latest)</version>
+</dependency>
+```
+
+**This dependency must be taken if you want to develop a plugin and use our permission system**
+```bash
+<dependency>
+  <groupId>eu.metacloudservice</groupId>
+  <artifactId>metacloud-permission</artifactId>
+  <version>(VERSION or latest)</version>
+</dependency>
+```
+
+
+**This dependency must be taken if you want to develop a plugin and use Command system**
+```bash
+<dependency>
+  <groupId>eu.metacloudservice</groupId>
+  <artifactId>metacloud-plugin</artifactId>
+  <version>(VERSION or latest)</version>
+</dependency>
 ```
