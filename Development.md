@@ -1,5 +1,5 @@
-# Repository
-For Maven
+# Maven import
+## Repository
 ```bash
 <repository>
   <id>metacloudservice-releases</id>
@@ -8,7 +8,7 @@ For Maven
 </repository>
 ```
 
-# Dependencies
+## Dependencies
 **This dependency must be taken if you want to develop a module**
 ```bash
 <dependency>
