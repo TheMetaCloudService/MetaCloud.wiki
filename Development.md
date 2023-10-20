@@ -54,6 +54,13 @@
 CloudPlayer cloudPlayer = CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME");
 ```
 
+**How to change server from cloudplayer**
+```bash
+CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connect(CloudAPI.getInstance().getServicePool().getService("SERVICE"));
+CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRanked("GROUP");
+CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRandom("GROUP");
+```
+
 
 ## Cloudservice
 **How to get a CloudService**
@@ -63,6 +70,5 @@ CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("
 
 **How to change the Service State**
 ```bash
-CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
-cloudService.setState(ServiceState.IN_GAME);
+CloudAPI.getInstance().getServicePool().getService("SERVICE").setState(ServiceState.IN_GAME);
 ```
