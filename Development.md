@@ -64,6 +64,10 @@ CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRandom("GROU
 ```bash
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").sendMessage("EXAMPLE");
 ```
+**Change the gamemode of an cloudplayer**
+```bash
+CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").changeGameMode(GameMode.CREATIVE);
+```
 
 ## Cloudservice
 **How to get a CloudService**
@@ -74,4 +78,14 @@ CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("
 **How to change the Service State**
 ```bash
 CloudAPI.getInstance().getServicePool().getService("SERVICE").setState(ServiceState.IN_GAME);
+```
+
+**How to stop a Service**
+```bash
+CloudAPI.getInstance().getServicePool().getService("SERVICE").shutdown();
+```
+
+**How to start a Service**
+```bash
+CloudAPI.getInstance().launchService("GROUP", AMOUNT);
 ```
