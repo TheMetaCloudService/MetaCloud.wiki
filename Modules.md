@@ -515,7 +515,7 @@
 # NPC
 ## Placeholders
 **For the Inventory and displayname**
-´´´bash
+```bash
 %group_name% -> Displays the name of a group.
 %online_services% -> Indicates the number of services that are currently online within a group.
 %max_players% -> Represents the maximum number of players that can be accommodated.
@@ -523,7 +523,7 @@
 ```
 
 **For the Items**
-´´´bash
+```bash
 %group_name% -> Displays the name of a group to which a service belongs.
 %service_name% -> Shows the name of a specific service.
 %max_players% -> Represents the maximum number of players that a particular service can accommodate.
