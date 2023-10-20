@@ -45,3 +45,5 @@ For Maven
   <version>(VERSION or latest)</version>
 </dependency>
 ```
+
+# CloudAPI Example Async & Sync
