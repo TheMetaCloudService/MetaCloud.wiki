@@ -1,10 +1,8 @@
 # CloudFlare
-## Information 
 The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).
 These can be made for any type of services - from BungeeCord to vanilla servers. It can handle multiple domains.
 
 # SyncProxy
-## Information
 The SyncProxy module manages the Motd, and the tab list header and footer.
 
 ## Placeholders
