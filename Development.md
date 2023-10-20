@@ -92,7 +92,7 @@ CloudAPI.getInstance().launchService("GROUP", AMOUNT);
 
 ## Events
 
-**How looks an Event class**
+**How looks an Listener class**
 ```bash
 public class ExampleEventListener implements ICloudListener {
 
@@ -102,4 +102,8 @@ public class ExampleEventListener implements ICloudListener {
     }
     
 }
+```
+**Register an Listener**
+```bash
+     CloudAPI.getInstance().getEventDriver().registerListener(new ExampleEventListener());
 ```
