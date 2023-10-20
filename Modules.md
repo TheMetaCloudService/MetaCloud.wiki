@@ -79,7 +79,7 @@ The NPC module allows spawning of fake-players for server selection.
 %max_players% -> Represents the maximum number of players that can be accommodated.
 %online_players% -> Shows the current number of players who are online.
 ```
-
+***
 **For the Items**
 ```bash
 %group_name% -> Displays the name of a group to which a service belongs.
