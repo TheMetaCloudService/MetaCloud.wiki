@@ -116,7 +116,7 @@
 
 
 
-## Permission
+# Permission
 **How looks the config?**
 ```bash
 {
