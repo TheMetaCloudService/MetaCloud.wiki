@@ -91,3 +91,15 @@ CloudAPI.getInstance().launchService("GROUP", AMOUNT);
 ```
 
 ## Events
+
+**How looks an Event class**
+```bash
+public class ExampleEventListener implements ICloudListener {
+
+    @Subscribe(priority = Priority.HIGHEST)
+    public void handle(CloudServiceLaunchEvent event){
+        
+    }
+    
+}
+```
