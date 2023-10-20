@@ -33,7 +33,7 @@
 %service_id% -> Shows the ID of the service
 ```
 ***
-**How looks the config?**
+## configuration
 ```bash
 {
   "configuration": [
