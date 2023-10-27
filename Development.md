@@ -82,7 +82,7 @@ CloudAPI.getInstance().getServicePool().getService("SERVICE").setState(ServiceSt
 ```
 ***
 **How to stop a Service**
-```bash
+```JAVA
 CloudAPI.getInstance().getServicePool().getService("SERVICE").shutdown();
 ```
 ***
