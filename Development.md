@@ -45,6 +45,38 @@
 </dependency>
 ```
 
+
+# Gradleimport
+## Repository
+```gradle
+maven {
+    name "metacloudserviceReleases"
+    url "https://repo.metacloudservice.eu/releases"
+}
+```
+
+## Dependencies
+**This dependency must be taken if you want to develop a module**
+```maven
+implementation "eu.metacloudservice:metacloud-driver:<VERSION or latest>"
+```
+***
+**This dependency must be taken if you want to develop a module or a plugin**
+```maven
+implementation "eu.metacloudservice:metacloud-api:<VERSION or latest>"
+```
+***
+**This dependency must be taken if you want to develop a plugin and use our permission system**
+```maven
+implementation "eu.metacloudservice:metacloud-permission:<VERSION or latest>"
+```
+***
+**This dependency must be taken if you want to develop a plugin and use Command system**
+```maven
+implementation "eu.metacloudservice:metacloud-plugin:<VERSION or latest>"
+```
+
+
 # CloudAPI
 
 ## Cloudplayer
