@@ -1,7 +1,7 @@
 > **Home**
 ***
 
-<center> **Maven**</center>
+                **Maven**
 ***
 
 
