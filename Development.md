@@ -61,40 +61,40 @@ CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRandom("GROU
 ```
 ***
 **Send an message to a cloudplayer**
-```bash
+```java
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").sendMessage("EXAMPLE");
 ```
 ***
 **Change the gamemode of an cloudplayer**
-```bash
+```java
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").changeGameMode(GameMode.CREATIVE);
 ```
 
 ## Cloudservice
 **How to get a CloudService**
-```bash
+```java
 CloudService cloudService = CloudAPI.getInstance().getServicePool().getService("SERVICE");
 ```
 ***
 **How to change the Service State**
-```bash
+```java
 CloudAPI.getInstance().getServicePool().getService("SERVICE").setState(ServiceState.IN_GAME);
 ```
 ***
 **How to stop a Service**
-```JAVA
+```java
 CloudAPI.getInstance().getServicePool().getService("SERVICE").shutdown();
 ```
 ***
 **How to start a Service**
-```bash
+```bajavash
 CloudAPI.getInstance().launchService("GROUP", AMOUNT);
 ```
 
 ## Events
 
 **How looks an Listener class**
-```bash
+```java
 public class ExampleEventListener implements ICloudListener {
 
     @Subscribe(priority = Priority.HIGHEST)
@@ -106,7 +106,7 @@ public class ExampleEventListener implements ICloudListener {
 ```
 ***
 **Register an Listener**
-```bash
+```java
      CloudAPI.getInstance().getEventDriver().registerListener(new ExampleEventListener());
 ```
 
@@ -146,6 +146,6 @@ Driver.getInstance().getWebServer().updateRoute(PATHE, JSON_STRING);
 ```
 ***
 **Create an Config**
-```
+```java
 new ConfigDriver(LOCATION).save(IConfigAdapter);
 ```
