@@ -1,6 +1,6 @@
 # Maven import
 ## Repository
-```bash
+```maven
 <repository>
   <id>metacloudservice-releases</id>
   <name> ► MetaCloud - Repository</name>
@@ -10,7 +10,7 @@
 
 ## Dependencies
 **This dependency must be taken if you want to develop a module**
-```bash
+```maven
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-driver</artifactId>
@@ -19,7 +19,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a module or a plugin**
-```bash
+```maven
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-api</artifactId>
@@ -28,7 +28,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use our permission system**
-```bash
+```maven
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-permission</artifactId>
@@ -37,7 +37,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use Command system**
-```bash
+```maven
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-plugin</artifactId>
