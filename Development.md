@@ -149,3 +149,8 @@ Driver.getInstance().getWebServer().updateRoute(PATHE, JSON_STRING);
 ```java
 new ConfigDriver(LOCATION).save(IConfigAdapter);
 ```
+***
+**Read an Config**
+```java
+IConfigAdapter config = (IConfigAdapter) new ConfigDriver(LOCATION).read(IConfigAdapter.class);
+```
