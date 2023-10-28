@@ -133,3 +133,15 @@ public class ExampleModule implements IModule {
     }
 }
 ```
+
+## Use Driver
+**Add somthing to the RestAPI**
+```Java
+        Driver.getInstance().getWebServer().addRoute(new RouteEntry(PATHE, JSON_STRING));
+
+```
+**Update somthing fromthe RestAPI**
+```Java
+        Driver.getInstance().getWebServer().updateRoute(PATHE, JSON_STRING);
+
+```
