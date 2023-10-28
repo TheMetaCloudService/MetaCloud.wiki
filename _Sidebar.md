@@ -1,4 +1,0 @@
-# METACLOUD WIKI
-***
-
-### Setup
