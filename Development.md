@@ -144,3 +144,8 @@ Driver.getInstance().getWebServer().addRoute(new RouteEntry(PATHE, JSON_STRING))
 ```Java
 Driver.getInstance().getWebServer().updateRoute(PATHE, JSON_STRING);
 ```
+***
+**Create an Config**
+```
+new ConfigDriver(LOCATION).save(IConfigAdapter);
+```
