@@ -113,7 +113,7 @@ public class ExampleEventListener implements ICloudListener {
 
 
 # Module
-## Settup
+## Setup
 
 ```java
 public class ExampleModule implements IModule {
