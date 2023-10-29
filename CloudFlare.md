@@ -1,6 +1,8 @@
 # CloudFlare
 The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).
 
+
+## Default config
 ```json
 {
   "email": "me@example.com",
