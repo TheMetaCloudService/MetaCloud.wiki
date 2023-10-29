@@ -13,7 +13,7 @@
 ***
 
 **This dependency must be taken if you want to develop a module**
-```pom
+```xml
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-driver</artifactId>
@@ -22,7 +22,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a module or a plugin**
-```pom
+```xml
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-api</artifactId>
@@ -31,7 +31,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use our permission system**
-```pom
+```xml
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-permission</artifactId>
@@ -40,7 +40,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use Command system**
-```pom
+```xml
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-plugin</artifactId>
