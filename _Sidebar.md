@@ -1,5 +1,1 @@
-# [Home](https://github.com/TheMetaCloudService/MetaCloud/wiki)
-
-***
-
-# [Installation](https://github.com/TheMetaCloudService/MetaCloud/wiki)
+![](https://i.ibb.co/Ryw8Whm/wiki.png)
