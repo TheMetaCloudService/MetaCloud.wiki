@@ -15,5 +15,5 @@
 * [![](https://i.ibb.co/1qmbBXr/permission.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
 * [![](https://i.ibb.co/gj4mHRV/sign.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
 * [![](https://i.ibb.co/0mYLdB1/npc.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
-* [![](https://i.ibb.co/47HTw4L/notify.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
+* [![](https://i.ibb.co/47HTw4L/notify.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki/Notify)
 * [![](https://i.ibb.co/ZVVwHnk/hub.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
