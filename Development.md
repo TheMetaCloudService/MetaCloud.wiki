@@ -88,12 +88,12 @@ implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
 
 ## Cloudplayer
 **How to get a CloudPlayer**
-```bash
+```java
 CloudPlayer cloudPlayer = CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME");
 ```
 ***
 **How to change server from cloudplayer**
-```bash
+```java
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connect(CloudAPI.getInstance().getServicePool().getService("SERVICE"));
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRanked("GROUP");
 CloudAPI.getInstance().getPlayerPool().getPlayer("USERNAME").connectRandom("GROUP");
@@ -126,7 +126,7 @@ CloudAPI.getInstance().getServicePool().getService("SERVICE").shutdown();
 ```
 ***
 **How to start a Service**
-```bajavash
+```java
 CloudAPI.getInstance().launchService("GROUP", AMOUNT);
 ```
 
