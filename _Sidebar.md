@@ -7,7 +7,7 @@
 ![](https://i.ibb.co/gjxQhk1/development.png)
 * [![](https://i.ibb.co/Jq8wCj1/getting-started.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki/Getting-Started)
 * [![](https://i.ibb.co/Cw7gwTr/cloudapi.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki/CloudAPI)
-* [![](https://i.ibb.co/WnsDxxV/module.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
+* [![](https://i.ibb.co/WnsDxxV/module.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki/Module)
 ***
 ![](https://i.ibb.co/Wyr49FV/modules.png)
 * [![](https://i.ibb.co/sgckTqW/cloudflare.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
