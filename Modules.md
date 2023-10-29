@@ -1,8 +1,6 @@
 
 
 
-# Hub
-The Hub module allows playern to connect to an lobby service by using `/hub`
 
 # SyncProxy
 The SyncProxy module manages the Motd, and the tab list header and footer.
