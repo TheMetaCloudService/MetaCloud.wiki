@@ -3,7 +3,7 @@ The SyncProxy module manages the Motd, and the tab list header and footer.
 
 ## Placeholders
 **For the MOTD**
-```java
+```xml
 %proxy_name% -> Displays the name of the proxy service (e.g., Proxy#1)
 %proxy_node% - >Shows the node where the proxy is running
 %proxy_group% -> Shows the name of the proxy group
@@ -14,7 +14,7 @@ The SyncProxy module manages the Motd, and the tab list header and footer.
 ```
 ***
 **For the Tablist**
-```java
+```xml
 %service_name% -> Displays the service name (e.g., MyService)
 %time% -> Shows the current time or a timestamp
 %memory% -> Shows the current memory usage of the service
