@@ -9,12 +9,16 @@
 ```
 
 ## Dependencies
+
+**LATEST VERSION:**  1.0.2
+***
+
 **This dependency must be taken if you want to develop a module**
 ```maven
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-driver</artifactId>
-  <version>(VERSION or latest)</version>
+  <version>(VERSION eg. 1.0.2)</version>
 </dependency>
 ```
 ***
@@ -23,7 +27,7 @@
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-api</artifactId>
-  <version>(VERSION or latest)</version>
+  <version>(VERSION eg. 1.0.2)</version>
 </dependency>
 ```
 ***
@@ -32,7 +36,7 @@
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-permission</artifactId>
-  <version>(VERSION or latest)</version>
+  <version>(VERSION eg. 1.0.2)</version>
 </dependency>
 ```
 ***
@@ -41,7 +45,7 @@
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-plugin</artifactId>
-  <version>(VERSION or latest)</version>
+  <version>(VERSION eg. 1.0.2)</version>
 </dependency>
 ```
 
@@ -56,24 +60,28 @@ maven {
 ```
 
 ## Dependencies
+
+**LATEST VERSION:**  1.0.2
+***
+
 **This dependency must be taken if you want to develop a module**
 ```maven
-implementation "eu.metacloudservice:metacloud-driver:<VERSION or latest>"
+implementation "eu.metacloudservice:metacloud-driver:VERSION eg. 1.0.2"
 ```
 ***
 **This dependency must be taken if you want to develop a module or a plugin**
 ```maven
-implementation "eu.metacloudservice:metacloud-api:<VERSION or latest>"
+implementation "eu.metacloudservice:metacloud-api:VERSION eg. 1.0.2"
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use our permission system**
 ```maven
-implementation "eu.metacloudservice:metacloud-permission:<VERSION or latest>"
+implementation "eu.metacloudservice:metacloud-permission:VERSION eg. 1.0.2"
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use Command system**
 ```maven
-implementation "eu.metacloudservice:metacloud-plugin:<VERSION or latest>"
+implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
 ```
 
 
