@@ -8,3 +8,4 @@
 * [![](https://i.ibb.co/Cw7gwTr/cloudapi.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
 * [![](https://i.ibb.co/WnsDxxV/module.png)](https://github.com/TheMetaCloudService/MetaCloud/wiki#installation)
 
+![](https://i.ibb.co/Wyr49FV/modules.png)
