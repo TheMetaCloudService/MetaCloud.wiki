@@ -1,10 +1,12 @@
-# Maven import
-## Repository
+# Repository
 ```xml
 <repository>
   <id>metacloudservice-releases</id>
   <url>https://repo.metacloudservice.eu/releases</url>
 </repository>
+```
+```gradle
+implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
 ```
 
 ## Dependencies
@@ -77,8 +79,4 @@ implementation "eu.metacloudservice:metacloud-api:VERSION eg. 1.0.2"
 ```gradle
 implementation "eu.metacloudservice:metacloud-permission:VERSION eg. 1.0.2"
 ```
-***
-**This dependency must be taken if you want to develop a plugin and use Command system**
-```gradle
-implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
-```
+
