@@ -35,11 +35,6 @@ The SyncProxy module manages the Motd, and the tab list header and footer.
 %service_id% -> Shows the ID of the service
 ```
 
-
-## Permission
-The CloudPerms module provides access in Minecraft to the internal Permission Management of Metacloud just like any other permission plugin
-
-
 ## Default Config
 ```json
 {
