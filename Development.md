@@ -1,6 +1,6 @@
 # Maven import
 ## Repository
-```maven
+```pom
 <repository>
   <id>metacloudservice-releases</id>
   <url>https://repo.metacloudservice.eu/releases</url>
@@ -13,7 +13,7 @@
 ***
 
 **This dependency must be taken if you want to develop a module**
-```maven
+```pom
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-driver</artifactId>
@@ -22,7 +22,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a module or a plugin**
-```maven
+```pom
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-api</artifactId>
@@ -31,7 +31,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use our permission system**
-```maven
+```pom
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-permission</artifactId>
@@ -40,7 +40,7 @@
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use Command system**
-```maven
+```pom
 <dependency>
   <groupId>eu.metacloudservice</groupId>
   <artifactId>metacloud-plugin</artifactId>
@@ -64,22 +64,22 @@ maven {
 ***
 
 **This dependency must be taken if you want to develop a module**
-```maven
+```gradle
 implementation "eu.metacloudservice:metacloud-driver:VERSION eg. 1.0.2"
 ```
 ***
 **This dependency must be taken if you want to develop a module or a plugin**
-```maven
+```gradle
 implementation "eu.metacloudservice:metacloud-api:VERSION eg. 1.0.2"
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use our permission system**
-```maven
+```gradle
 implementation "eu.metacloudservice:metacloud-permission:VERSION eg. 1.0.2"
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use Command system**
-```maven
+```gradle
 implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
 ```
 
