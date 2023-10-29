@@ -1,6 +1,6 @@
 # Maven import
 ## Repository
-```pom
+```xml
 <repository>
   <id>metacloudservice-releases</id>
   <url>https://repo.metacloudservice.eu/releases</url>
