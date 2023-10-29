@@ -3,7 +3,7 @@
 # Signs
 The sign system has a sorted, animated live-updating sign system
 ## Placeholders
-```bash
+```xml
 %service_group_name% -> Displays the name of the service group to which the service belongs.
 %service_name% -> Shows the name of the service.
 %service_id% -> Displays the ID of the service.
