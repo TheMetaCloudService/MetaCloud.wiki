@@ -127,7 +127,7 @@ CloudAPI.getInstance().getServicePool().getService("SERVICE").shutdown();
 ***
 **How to start a Service**
 ```java
-CloudAPI.getInstance().launchService("GROUP", AMOUNT);
+CloudAPI.getInstance().launchService("GROUP", 5);
 ```
 
 ## Events
