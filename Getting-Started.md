@@ -6,7 +6,10 @@
 </repository>
 ```
 ```gradle
-implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
+maven {
+    name "metacloudserviceReleases"
+    url "https://repo.metacloudservice.eu/releases"
+}
 ```
 
 ## Dependencies
@@ -22,6 +25,9 @@ implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
   <version>(VERSION eg. 1.0.2)</version>
 </dependency>
 ```
+```gradle
+implementation "eu.metacloudservice:metacloud-driver:VERSION eg. 1.0.2"
+```
 ***
 **This dependency must be taken if you want to develop a module or a plugin**
 ```xml
@@ -30,6 +36,9 @@ implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
   <artifactId>metacloud-api</artifactId>
   <version>(VERSION eg. 1.0.2)</version>
 </dependency>
+```
+```gradle
+implementation "eu.metacloudservice:metacloud-api:VERSION eg. 1.0.2"
 ```
 ***
 **This dependency must be taken if you want to develop a plugin and use our permission system**
@@ -40,6 +49,9 @@ implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
   <version>(VERSION eg. 1.0.2)</version>
 </dependency>
 ```
+```gradle
+implementation "eu.metacloudservice:metacloud-permission:VERSION eg. 1.0.2"
+```
 ***
 **This dependency must be taken if you want to develop a plugin and use Command system**
 ```xml
@@ -49,34 +61,6 @@ implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
   <version>(VERSION eg. 1.0.2)</version>
 </dependency>
 ```
-
-
-# Gradle import
-## Repository
 ```gradle
-maven {
-    name "metacloudserviceReleases"
-    url "https://repo.metacloudservice.eu/releases"
-}
+implementation "eu.metacloudservice:metacloud-plugin:VERSION eg. 1.0.2"
 ```
-
-## Dependencies
-
-**LATEST VERSION:**  1.0.2
-***
-
-**This dependency must be taken if you want to develop a module**
-```gradle
-implementation "eu.metacloudservice:metacloud-driver:VERSION eg. 1.0.2"
-```
-***
-**This dependency must be taken if you want to develop a module or a plugin**
-```gradle
-implementation "eu.metacloudservice:metacloud-api:VERSION eg. 1.0.2"
-```
-***
-**This dependency must be taken if you want to develop a plugin and use our permission system**
-```gradle
-implementation "eu.metacloudservice:metacloud-permission:VERSION eg. 1.0.2"
-```
-
