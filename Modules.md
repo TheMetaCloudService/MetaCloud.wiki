@@ -1,19 +1,4 @@
 
-***
-# Signs
-The sign system has a sorted, animated live-updating sign system
-## Placeholders
-```bash
-%service_group_name% -> Displays the name of the service group to which the service belongs.
-%service_name% -> Shows the name of the service.
-%service_id% -> Displays the ID of the service.
-%service_state% -> Indicates the current state of the service.
-%online_players% -> Shows the current number of online players for the service.
-%service_motd% -> Displays the Message of the Day (MOTD) for the service.
-%max_players% -> Indicates the maximum number of players that the service can accommodate simultaneously.
-%service_node% -> Shows the node where the service is currently running.
-```
-
 # NPC
 The NPC module allows spawning of fake-players for server selection.
 
