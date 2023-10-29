@@ -1,7 +1,5 @@
 
 
-# CloudFlare
-The Cloudflare module allows automatic creation of DNS Records in [Cloudflare](https://cloudflare.com/).
 
 # Hub
 The Hub module allows playern to connect to an lobby service by using `/hub`
