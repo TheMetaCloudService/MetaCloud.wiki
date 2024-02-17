@@ -1,14 +1,1 @@
-# Requirements
-**minimal requirements:**
-
-* Java 17
-* Linux/Windows server with a minimum of 3GB Memory and 2 vCores
-* Internet connection
-
-**recommended requirements:**
-
-* Java 17
-* Linux/Windows server with a minimum of 8GB Memory and 4 vCores
-* Internet connection
-
-    
+# You can find the new german documentation at https://metacloud.gitbook.io/metacloud-willkommen/ and the english documentation at https://metacloud.gitbook.io/metacloud-welcome/.
